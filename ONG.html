@@ -1,0 +1,102 @@
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ONG.css">
+    <title>Formulário</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h3>Cadastro para Adoção</h3>
+
+        <form id="formulario">
+
+            <label>Nome:</label>
+            <input type="text" id="nome">
+            <div id="erroNome" class="erro"></div>
+
+            <label>Email:</label>
+            <input type="email" id="email">
+            <div id="erroEmail" class="erro"></div>
+
+            <label>Telefone:</label>
+            <input type="text" id="telefone">
+            <div id="erroTelefone" class="erro"></div>
+
+            <label>CPF:</label>
+            <input type="text" id="cpf">
+            <div id="erroCpf" class="erro"></div>
+
+            <label>Idade:</label>
+            <input type="number" id="idade">
+            <div id="erroIdade" class="erro"></div>
+
+            <label>Cidade:</label>
+            <input type="text" id="cidade">
+            <div id="erroCidade" class="erro"></div>
+
+            <label>Tipo de moradia:</label>
+            <select id="moradia">
+                <option value="">Selecione</option>
+                <option value="casa">Casa</option>
+                <option value="apartamento">Apartamento</option>
+            </select>
+            <div id="erroMoradia" class="erro"></div>
+
+            <!-- CAMPO DINÂMICO -->
+            <div id="campoExtra" style="display:none;">
+                <label id="labelExtra"></label>
+                <select id="respostaExtra">
+                    <option value="">Selecione</option>
+                    <option value="sim">Sim</option>
+                    <option value="nao">Não</option>
+                </select>
+                <div id="erroExtra" class="erro"></div>
+            </div>
+
+            <label>Possui quintal?</label>
+            <select id="quintal">
+                <option value="">Selecione</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+            </select>
+            <div id="erroQuintal" class="erro"></div>
+
+            <label>Já teve pet?</label>
+            <select id="pet">
+                <option value="">Selecione</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+            </select>
+            <div id="erroPet" class="erro"></div>
+
+            <label>Horas sozinho por dia:</label>
+            <input type="number" id="horas">
+            <div id="erroHoras" class="erro"></div>
+
+            <label>Motivo da adoção:</label>
+            <textarea id="motivo"></textarea>
+            <div id="erroMotivo" class="erro"></div>
+
+            <label>
+                <input type="checkbox" id="termo"> Aceito o termo
+            </label>
+            <div id="erroTermo" class="erro"></div>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+
+        <div class="resultado" id="resultado"></div>
+
+    </div>
+
+    <script src="ONG.js"></script>
+
+</body>
+
+</html>
